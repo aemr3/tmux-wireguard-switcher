@@ -122,10 +122,11 @@ is_active() {
   return 1
 }
 
+number_keys=1234567890
 declare -a VAR
 for i in "${!tunnels[@]}"; do
   name="${tunnels[i]}"
-  key=$((i + 1))
+  key="${number_keys:i:1}"
   if is_active "$name"; then
     VAR+=("● $name  (disconnect)" "$key" "$(menu_action "$(wg_down "$name")")")
   elif [ ${#active[@]} -gt 0 ]; then
