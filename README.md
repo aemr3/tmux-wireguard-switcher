@@ -71,7 +71,8 @@ Prints `󰖂 <tunnel>` when a tunnel is up, nothing otherwise.
 ## Usage
 
 - `prefix + v` — open the popup
-- Number keys — toggle a tunnel (up if down, switch if another is active)
+- `1`–`9` and `0` — toggle one of the first ten tunnels (`0` selects the tenth)
+- Arrow keys and `Enter` — select any tunnel, including those after the tenth
 - `d` — disconnect active tunnel
 - `q` — close menu
 
